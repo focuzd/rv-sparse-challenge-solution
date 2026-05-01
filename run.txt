@@ -1,0 +1,202 @@
+rows:28 cols:35
+Iter  0 [ 28x 35, density=0.29, nnz= 264]: PASS (Max error: 0.00e+000)
+rows:20 cols:11
+Iter  1 [ 20x 11, density=0.28, nnz=  60]: PASS (Max error: 0.00e+000)
+rows:13 cols:6
+Iter  2 [ 13x  6, density=0.12, nnz=   8]: PASS (Max error: 0.00e+000)
+rows:26 cols:10
+Iter  3 [ 26x 10, density=0.37, nnz=  85]: PASS (Max error: 0.00e+000)
+rows:12 cols:28
+Iter  4 [ 12x 28, density=0.23, nnz=  80]: PASS (Max error: 0.00e+000)
+rows:6 cols:15
+Iter  5 [  6x 15, density=0.22, nnz=  24]: PASS (Max error: 0.00e+000)
+rows:35 cols:16
+Iter  6 [ 35x 16, density=0.38, nnz= 209]: PASS (Max error: 0.00e+000)
+rows:29 cols:34
+Iter  7 [ 29x 34, density=0.37, nnz= 361]: PASS (Max error: 0.00e+000)
+rows:13 cols:12
+Iter  8 [ 13x 12, density=0.27, nnz=  44]: PASS (Max error: 0.00e+000)
+rows:10 cols:43
+Iter  9 [ 10x 43, density=0.07, nnz=  25]: PASS (Max error: 0.00e+000)
+rows:14 cols:23
+Iter 10 [ 14x 23, density=0.39, nnz= 139]: PASS (Max error: 0.00e+000)
+rows:25 cols:42
+Iter 11 [ 25x 42, density=0.36, nnz= 380]: PASS (Max error: 0.00e+000)
+rows:12 cols:18
+Iter 12 [ 12x 18, density=0.26, nnz=  72]: PASS (Max error: 0.00e+000)
+rows:17 cols:33
+Iter 13 [ 17x 33, density=0.33, nnz= 181]: PASS (Max error: 0.00e+000)
+rows:9 cols:25
+Iter 14 [  9x 25, density=0.36, nnz=  89]: PASS (Max error: 0.00e+000)
+rows:10 cols:6
+Iter 15 [ 10x  6, density=0.25, nnz=  12]: PASS (Max error: 0.00e+000)
+rows:36 cols:31
+Iter 16 [ 36x 31, density=0.06, nnz=  78]: PASS (Max error: 0.00e+000)
+rows:35 cols:9
+Iter 17 [ 35x  9, density=0.29, nnz= 109]: PASS (Max error: 0.00e+000)
+rows:26 cols:7
+Iter 18 [ 26x  7, density=0.20, nnz=  38]: PASS (Max error: 0.00e+000)
+rows:30 cols:31
+Iter 19 [ 30x 31, density=0.28, nnz= 265]: PASS (Max error: 0.00e+000)
+rows:20 cols:36
+Iter 20 [ 20x 36, density=0.34, nnz= 261]: PASS (Max error: 0.00e+000)
+rows:18 cols:27
+Iter 21 [ 18x 27, density=0.27, nnz= 144]: PASS (Max error: 0.00e+000)
+rows:7 cols:15
+Iter 22 [  7x 15, density=0.29, nnz=  37]: PASS (Max error: 0.00e+000)
+rows:40 cols:39
+Iter 23 [ 40x 39, density=0.20, nnz= 308]: PASS (Max error: 0.00e+000)
+rows:8 cols:11
+Iter 24 [  8x 11, density=0.29, nnz=  34]: PASS (Max error: 0.00e+000)
+rows:8 cols:31
+Iter 25 [  8x 31, density=0.21, nnz=  53]: PASS (Max error: 0.00e+000)
+rows:28 cols:21
+Iter 26 [ 28x 21, density=0.25, nnz= 139]: PASS (Max error: 0.00e+000)
+rows:43 cols:19
+Iter 27 [ 43x 19, density=0.12, nnz=  90]: PASS (Max error: 0.00e+000)
+rows:44 cols:6
+Iter 28 [ 44x  6, density=0.25, nnz=  56]: PASS (Max error: 0.00e+000)
+rows:34 cols:34
+Iter 29 [ 34x 34, density=0.19, nnz= 220]: PASS (Max error: 0.00e+000)
+rows:40 cols:45
+Iter 30 [ 40x 45, density=0.37, nnz= 661]: PASS (Max error: 0.00e+000)
+rows:5 cols:39
+Iter 31 [  5x 39, density=0.14, nnz=  24]: PASS (Max error: 0.00e+000)
+rows:5 cols:41
+Iter 32 [  5x 41, density=0.32, nnz=  58]: PASS (Max error: 0.00e+000)
+rows:31 cols:44
+Iter 33 [ 31x 44, density=0.09, nnz= 124]: PASS (Max error: 0.00e+000)
+rows:9 cols:39
+Iter 34 [  9x 39, density=0.37, nnz= 121]: PASS (Max error: 0.00e+000)
+rows:23 cols:40
+Iter 35 [ 23x 40, density=0.38, nnz= 372]: PASS (Max error: 0.00e+000)
+rows:7 cols:41
+Iter 36 [  7x 41, density=0.26, nnz=  77]: PASS (Max error: 0.00e+000)
+rows:9 cols:33
+Iter 37 [  9x 33, density=0.38, nnz= 117]: PASS (Max error: 0.00e+000)
+rows:12 cols:35
+Iter 38 [ 12x 35, density=0.23, nnz= 120]: PASS (Max error: 0.00e+000)
+rows:5 cols:21
+Iter 39 [  5x 21, density=0.13, nnz=  10]: PASS (Max error: 0.00e+000)
+rows:11 cols:11
+Iter 40 [ 11x 11, density=0.05, nnz=   8]: PASS (Max error: 0.00e+000)
+rows:8 cols:11
+Iter 41 [  8x 11, density=0.37, nnz=  25]: PASS (Max error: 0.00e+000)
+rows:24 cols:9
+Iter 42 [ 24x  9, density=0.30, nnz=  54]: PASS (Max error: 0.00e+000)
+rows:22 cols:16
+Iter 43 [ 22x 16, density=0.35, nnz= 114]: PASS (Max error: 0.00e+000)
+rows:32 cols:33
+Iter 44 [ 32x 33, density=0.28, nnz= 295]: PASS (Max error: 0.00e+000)
+rows:43 cols:7
+Iter 45 [ 43x  7, density=0.34, nnz= 105]: PASS (Max error: 0.00e+000)
+rows:37 cols:45
+Iter 46 [ 37x 45, density=0.27, nnz= 447]: PASS (Max error: 0.00e+000)
+rows:34 cols:17
+Iter 47 [ 34x 17, density=0.17, nnz= 100]: PASS (Max error: 0.00e+000)
+rows:12 cols:40
+Iter 48 [ 12x 40, density=0.24, nnz= 102]: PASS (Max error: 0.00e+000)
+rows:41 cols:24
+Iter 49 [ 41x 24, density=0.14, nnz= 146]: PASS (Max error: 0.00e+000)
+rows:33 cols:7
+Iter 50 [ 33x  7, density=0.21, nnz=  51]: PASS (Max error: 0.00e+000)
+rows:39 cols:26
+Iter 51 [ 39x 26, density=0.13, nnz= 107]: PASS (Max error: 0.00e+000)
+rows:13 cols:37
+Iter 52 [ 13x 37, density=0.06, nnz=  33]: PASS (Max error: 0.00e+000)
+rows:22 cols:15
+Iter 53 [ 22x 15, density=0.11, nnz=  30]: PASS (Max error: 0.00e+000)
+rows:33 cols:11
+Iter 54 [ 33x 11, density=0.09, nnz=  38]: PASS (Max error: 0.00e+000)
+rows:22 cols:33
+Iter 55 [ 22x 33, density=0.12, nnz=  96]: PASS (Max error: 0.00e+000)
+rows:32 cols:17
+Iter 56 [ 32x 17, density=0.26, nnz= 135]: PASS (Max error: 0.00e+000)
+rows:20 cols:13
+Iter 57 [ 20x 13, density=0.08, nnz=  26]: PASS (Max error: 0.00e+000)
+rows:25 cols:38
+Iter 58 [ 25x 38, density=0.10, nnz=  99]: PASS (Max error: 0.00e+000)
+rows:19 cols:27
+Iter 59 [ 19x 27, density=0.37, nnz= 178]: PASS (Max error: 0.00e+000)
+rows:22 cols:40
+Iter 60 [ 22x 40, density=0.24, nnz= 198]: PASS (Max error: 0.00e+000)
+rows:39 cols:42
+Iter 61 [ 39x 42, density=0.15, nnz= 241]: PASS (Max error: 0.00e+000)
+rows:28 cols:7
+Iter 62 [ 28x  7, density=0.34, nnz=  69]: PASS (Max error: 0.00e+000)
+rows:44 cols:45
+Iter 63 [ 44x 45, density=0.30, nnz= 599]: PASS (Max error: 0.00e+000)
+rows:39 cols:15
+Iter 64 [ 39x 15, density=0.23, nnz= 123]: PASS (Max error: 0.00e+000)
+rows:9 cols:11
+Iter 65 [  9x 11, density=0.28, nnz=  29]: PASS (Max error: 0.00e+000)
+rows:28 cols:17
+Iter 66 [ 28x 17, density=0.17, nnz=  84]: PASS (Max error: 0.00e+000)
+rows:28 cols:7
+Iter 67 [ 28x  7, density=0.15, nnz=  26]: PASS (Max error: 0.00e+000)
+rows:28 cols:17
+Iter 68 [ 28x 17, density=0.10, nnz=  45]: PASS (Max error: 0.00e+000)
+rows:45 cols:28
+Iter 69 [ 45x 28, density=0.33, nnz= 417]: PASS (Max error: 0.00e+000)
+rows:15 cols:31
+Iter 70 [ 15x 31, density=0.21, nnz=  98]: PASS (Max error: 0.00e+000)
+rows:17 cols:25
+Iter 71 [ 17x 25, density=0.39, nnz= 146]: PASS (Max error: 0.00e+000)
+rows:43 cols:31
+Iter 72 [ 43x 31, density=0.33, nnz= 429]: PASS (Max error: 0.00e+000)
+rows:43 cols:23
+Iter 73 [ 43x 23, density=0.15, nnz= 141]: PASS (Max error: 0.00e+000)
+rows:10 cols:41
+Iter 74 [ 10x 41, density=0.22, nnz=  89]: PASS (Max error: 0.00e+000)
+rows:17 cols:18
+Iter 75 [ 17x 18, density=0.36, nnz= 100]: PASS (Max error: 0.00e+000)
+rows:44 cols:34
+Iter 76 [ 44x 34, density=0.34, nnz= 521]: PASS (Max error: 0.00e+000)
+rows:27 cols:8
+Iter 77 [ 27x  8, density=0.08, nnz=  19]: PASS (Max error: 0.00e+000)
+rows:22 cols:45
+Iter 78 [ 22x 45, density=0.24, nnz= 231]: PASS (Max error: 0.00e+000)
+rows:16 cols:33
+Iter 79 [ 16x 33, density=0.33, nnz= 171]: PASS (Max error: 0.00e+000)
+rows:7 cols:43
+Iter 80 [  7x 43, density=0.38, nnz= 111]: PASS (Max error: 0.00e+000)
+rows:27 cols:44
+Iter 81 [ 27x 44, density=0.34, nnz= 404]: PASS (Max error: 0.00e+000)
+rows:14 cols:20
+Iter 82 [ 14x 20, density=0.08, nnz=  29]: PASS (Max error: 0.00e+000)
+rows:45 cols:33
+Iter 83 [ 45x 33, density=0.17, nnz= 246]: PASS (Max error: 0.00e+000)
+rows:6 cols:8
+Iter 84 [  6x  8, density=0.15, nnz=   6]: PASS (Max error: 0.00e+000)
+rows:22 cols:44
+Iter 85 [ 22x 44, density=0.32, nnz= 297]: PASS (Max error: 0.00e+000)
+rows:20 cols:30
+Iter 86 [ 20x 30, density=0.19, nnz= 117]: PASS (Max error: 0.00e+000)
+rows:17 cols:17
+Iter 87 [ 17x 17, density=0.16, nnz=  46]: PASS (Max error: 0.00e+000)
+rows:35 cols:24
+Iter 88 [ 35x 24, density=0.34, nnz= 285]: PASS (Max error: 0.00e+000)
+rows:5 cols:14
+Iter 89 [  5x 14, density=0.30, nnz=  24]: PASS (Max error: 0.00e+000)
+rows:9 cols:21
+Iter 90 [  9x 21, density=0.09, nnz=  11]: PASS (Max error: 0.00e+000)
+rows:11 cols:24
+Iter 91 [ 11x 24, density=0.24, nnz=  60]: PASS (Max error: 0.00e+000)
+rows:16 cols:16
+Iter 92 [ 16x 16, density=0.23, nnz=  53]: PASS (Max error: 0.00e+000)
+rows:35 cols:39
+Iter 93 [ 35x 39, density=0.15, nnz= 189]: PASS (Max error: 0.00e+000)
+rows:30 cols:35
+Iter 94 [ 30x 35, density=0.19, nnz= 190]: PASS (Max error: 0.00e+000)
+rows:10 cols:12
+Iter 95 [ 10x 12, density=0.20, nnz=  27]: PASS (Max error: 0.00e+000)
+rows:42 cols:29
+Iter 96 [ 42x 29, density=0.22, nnz= 264]: PASS (Max error: 0.00e+000)
+rows:41 cols:21
+Iter 97 [ 41x 21, density=0.22, nnz= 181]: PASS (Max error: 0.00e+000)
+rows:23 cols:11
+Iter 98 [ 23x 11, density=0.09, nnz=  20]: PASS (Max error: 0.00e+000)
+rows:5 cols:11
+Iter 99 [  5x 11, density=0.10, nnz=   0]: PASS (Max error: 0.00e+000)
+
+All tests passed! (100/100 iterations passed)
